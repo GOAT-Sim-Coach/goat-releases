@@ -1,6 +1,6 @@
 {
-  "version": "0.9.302",
-  "url": "https://github.com/GOAT-Sim-Coach/goat-releases/releases/download/v0.9.302/GOAT-Setup-0.9.302.exe",
-  "sha256": "19f55f9b4bb6b627ed5479de95e1792c4b59f3b5561157f920527be9511f4b8c",
-  "notes": "What's new in 0.9.302 (beta)\n- Wet and dry reference laps: wet-tyre laps get their own reference lap, apart from dry ones; your first clean wet lap becomes the wet reference.\n- Not-clean reference shown: when every lap had an off, the reference lap is the one with the least time off, and it is marked \u201cnot clean\u201d."
+  "version": "0.9.303",
+  "url": "https://github.com/GOAT-Sim-Coach/goat-releases/releases/download/v0.9.303/GOAT-Setup-0.9.303.exe",
+  "sha256": "a26ff8adb4ed0a7b29075c6b6d518f4341ccfbd5312a981ff7a4eb054b634ee4",
+  "notes": "What's new in 0.9.303 (beta)\n- Corner lights match live: after the session, the corner lights read your brake and throttle points from the same raw data SMART uses live, so a corner no longer shows amber live and red afterwards.\n- Spanish overlay label: the overlay's \u201cREF: session best\u201d label is now translated into Spanish."
 }
