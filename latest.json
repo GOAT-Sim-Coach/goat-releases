@@ -1,6 +1,6 @@
 {
-  "version": "0.9.303",
-  "url": "https://github.com/GOAT-Sim-Coach/goat-releases/releases/download/v0.9.303/GOAT-Setup-0.9.303.exe",
-  "sha256": "a26ff8adb4ed0a7b29075c6b6d518f4341ccfbd5312a981ff7a4eb054b634ee4",
-  "notes": "What's new in 0.9.303 (beta)\n- Corner lights match live: after the session, the corner lights read your brake and throttle points from the same raw data SMART uses live, so a corner no longer shows amber live and red afterwards.\n- Spanish overlay label: the overlay's \u201cREF: session best\u201d label is now translated into Spanish."
+  "version": "0.9.304",
+  "url": "https://github.com/GOAT-Sim-Coach/goat-releases/releases/download/v0.9.304/GOAT-Setup-0.9.304.exe",
+  "sha256": "70f12b80c286a1563135173fed33e09bdfecb69872ad8719f3f29f9d2501538c",
+  "notes": "What's new in 0.9.304 (beta)\n- One-lap corner read kept: a short session's corner read in the digest and the debrief no longer goes silent when SMART counted a lap the corner lights did not score.\n- No more empty drive logs: GOAT no longer saves a drive log for a car that never moves, and closes an open log after 30 minutes parked."
 }
